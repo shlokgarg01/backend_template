@@ -1,7 +1,7 @@
 export const USER_ROLES = Object.freeze({
-  CAPITAL_SEEKER: 'capital_seeker',
-  CAPITAL_PROVIDER: 'capital_provider',
-  CAPITAL_ADVISOR: 'capital_advisor',
+  USER: 'user',
+  ADMIN: 'admin',
+  SUPER_ADMIN: 'super_admin',
 });
 export const USER_ROLE_VALUES = Object.values(USER_ROLES);
 
