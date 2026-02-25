@@ -9,4 +9,7 @@ export const config = {
   jwtRefreshExpiry: process.env.JWT_REFRESH_EXPIRY || '7d',
   otpExpiryMinutes: parseInt(process.env.OTP_EXPIRY_MINUTES || '10', 10),
   otpLength: parseInt(process.env.OTP_LENGTH || '6', 10),
+
+  smtpUser: process.env.SMTP_USER,
+  smtpPass: process.env.SMTP_PASS,
 };

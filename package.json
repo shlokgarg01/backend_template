@@ -6,7 +6,9 @@
   "type": "module",
   "scripts": {
     "start": "node src/index.js",
-    "dev": "node --watch src/index.js"
+    "dev": "nodemon --watch src/index.js",
+    "deploy": "npm i && pm2 start src/index.js --name proquity-backend",
+    "redeploy": "npm i && pm2 restart proquity-backend --update-env"
   },
   "keywords": [],
   "author": "",
@@ -19,6 +21,8 @@
     "express-validator": "^7.3.1",
     "jsonwebtoken": "^9.0.3",
     "mongoose": "^9.2.2",
-    "morgan": "^1.10.1"
+    "mongoose-delete": "^1.0.7",
+    "morgan": "^1.10.1",
+    "nodemailer": "^8.0.1"
   }
 }
